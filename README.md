@@ -2,7 +2,7 @@
 
 A simple desktop application built with Python, Tkinter, and MySQL to keep track of lost and found items.
 
-I built this as a mini-project using Tkinter (`ttk`) for the interface and a local MySQL database to store entries, search through reported items, and update their status once resolved.
+We built this as a mini-project using Tkinter (`ttk`) for the interface and a local MySQL database to store entries, search through reported items, and update their status once resolved.
 
 ## What it does
 - Log a lost or found item along with where it was seen and who to contact
@@ -46,3 +46,7 @@ I built this as a mini-project using Tkinter (`ttk`) for the interface and a loc
    ```bash
    python main.py
    ```
+
+## Team Members
+- Ron Mathew Joseph ([@ronmjoseph](https://github.com/ronmjoseph))
+- Ravi Sanka RK ([@ravisankarrk](https://github.com/ravisankarrk))
