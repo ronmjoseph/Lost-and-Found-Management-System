@@ -1,8 +1,8 @@
 # Lost & Found Management System
 
-A simple desktop application built with Python, Tkinter, and MySQL to keep track of lost and found items.
+A desktop application built with Python, Tkinter, and MySQL to keep track of lost and found items, developed as a Semester 1 group project for **Algorithmic Thinking with Python (UCEST105)**.
 
-We built this as a mini-project using Tkinter (`ttk`) for the interface and a local MySQL database to store entries, search through reported items, and update their status once resolved.
+It uses Tkinter (`ttk`) for the user interface and a local MySQL database to store entries, search through reported items, and update their status once resolved.
 
 ## What it does
 - Log a lost or found item along with where it was seen and who to contact
